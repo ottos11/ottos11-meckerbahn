@@ -1,0 +1,1156 @@
+{
+ "built": "2026-12-22T10:26:48Z",
+ "from": "2026-12-08",
+ "days": 35,
+ "estimatedBefore": "2026-12-05",
+ "feedDate": "2026-12-19",
+ "feedStart": "2026-12-05",
+ "feedEnd": "2027-03-31",
+ "source": "DELFI e.V., Sollfahrplandaten Deutschland (GTFS), CC BY 4.0",
+ "cities": {
+  "hamburg": {
+   "stops": 5129,
+   "patterns": 2666,
+   "perDay": [
+    669045,
+    668927,
+    669188,
+    677036,
+    483364,
+    348900,
+    627979,
+    628051,
+    627972,
+    627901,
+    635471,
+    456122,
+    345338,
+    607605,
+    607568,
+    603051,
+    445163,
+    356403,
+    356805,
+    349056,
+    601922,
+    601926,
+    601923,
+    459937,
+    371751,
+    465427,
+    350866,
+    616930,
+    616984,
+    616928,
+    628745,
+    638199,
+    465468,
+    350989,
+    641958
+   ],
+   "dupRemoved": 412940,
+   "agencies": [
+    [
+     "Hochbahn Bus",
+     "BUS",
+     1842218
+    ],
+    [
+     "VHH Bus",
+     "BUS",
+     1319116
+    ],
+    [
+     "Hochbahn U-Bahn",
+     "SUBWAY",
+     376854
+    ],
+    [
+     "KVG_HVV",
+     "BUS",
+     257933
+    ],
+    [
+     "S-Bahn Hamburg",
+     "SUBURBAN",
+     110973
+    ],
+    [
+     "KVIPVH",
+     "BUS",
+     98139
+    ],
+    [
+     "AKMasten",
+     "BUS",
+     59149
+    ],
+    [
+     "VGS_Hamburg",
+     "BUS",
+     21685
+    ],
+    [
+     "KVIP-AST",
+     "BUS",
+     14600
+    ],
+    [
+     "KVG Stade GmbH & Co. KG",
+     "BUS",
+     8970
+    ],
+    [
+     "Autokraft Kiel GmbH",
+     "BUS",
+     7169
+    ],
+    [
+     "DB Regio AG Nord",
+     "BUS",
+     2199
+    ],
+    [
+     "MOIN Mobilitätsinfrastruktur und -betriebs GmbH Landkreis Lü",
+     "BUS",
+     2082
+    ],
+    [
+     "die linie",
+     "BUS",
+     1529
+    ],
+    [
+     "S-Bahn Hamburg",
+     "BUS",
+     824
+    ],
+    [
+     "AKN Eisenbahn GmbH",
+     "BUS",
+     756
+    ],
+    [
+     "Ratzeburg-Möllner Verkehrsbetriebe GmbH",
+     "BUS",
+     443
+    ],
+    [
+     "Nordbahn Eisenbahngesellschaft",
+     "BUS",
+     391
+    ],
+    [
+     "AST VHH",
+     "BUS",
+     200
+    ],
+    [
+     "metronom",
+     "BUS",
+     28
+    ],
+    [
+     "Regionalverkehre Start Deutschland GmbH",
+     "BUS",
+     26
+    ],
+    [
+     "Nahreisezug",
+     "BUS",
+     4
+    ],
+    [
+     "Weser-Ems-Bus Betrieb Bremen",
+     "BUS",
+     3
+    ]
+   ]
+  },
+  "berlin": {
+   "stops": 5115,
+   "patterns": 3743,
+   "perDay": [
+    1132991,
+    1132755,
+    1132959,
+    1139421,
+    867750,
+    709153,
+    1124397,
+    1124366,
+    1124205,
+    1124100,
+    1130965,
+    848876,
+    720866,
+    1119314,
+    1119277,
+    1085574,
+    839802,
+    720738,
+    720795,
+    716826,
+    1080589,
+    1080683,
+    1084494,
+    857185,
+    724395,
+    840894,
+    715368,
+    1116301,
+    1116432,
+    1116174,
+    1116093,
+    1123006,
+    843406,
+    716068,
+    1113548
+   ],
+   "dupRemoved": 448,
+   "agencies": [
+    [
+     "Berliner Verkehrsbetriebe",
+     "BUS",
+     3024262
+    ],
+    [
+     "Berliner Verkehrsbetriebe",
+     "TRAM",
+     892329
+    ],
+    [
+     "S-Bahn Berlin GmbH",
+     "SUBURBAN",
+     313011
+    ],
+    [
+     "Berliner Verkehrsbetriebe",
+     "SUBWAY",
+     252683
+    ],
+    [
+     "Verkehrsbetrieb Potsdam GmbH",
+     "BUS",
+     122953
+    ],
+    [
+     "Barnimer Busgesellschaft mbH",
+     "BUS",
+     97694
+    ],
+    [
+     "regiobus Potsdam Mittelmark GmbH",
+     "BUS",
+     75117
+    ],
+    [
+     "Regionale Verkehrsgesellschaft Dahme-Spreewald mbH",
+     "BUS",
+     63942
+    ],
+    [
+     "Oberhavel Verkehrsgesellschaft mbH",
+     "BUS",
+     56310
+    ],
+    [
+     "Havelbus Verkehrsgesellschaft mbH",
+     "BUS",
+     56291
+    ],
+    [
+     "Verkehrsgesellschaft Teltow-Fläming mbH",
+     "BUS",
+     35324
+    ],
+    [
+     "Verkehrsbetrieb Potsdam GmbH",
+     "TRAM",
+     32791
+    ],
+    [
+     "mobus Märkisch-Oderland Bus GmbH",
+     "BUS",
+     22668
+    ],
+    [
+     "S-Bahn Berlin GmbH",
+     "BUS",
+     19045
+    ],
+    [
+     "Busverkehr Oder-Spree GmbH",
+     "BUS",
+     16127
+    ],
+    [
+     "Schöneicher Rüdersdorfer Straßenbahn GmbH",
+     "TRAM",
+     6926
+    ],
+    [
+     "DB Regio Nord-Ost",
+     "BUS",
+     2474
+    ],
+    [
+     "Strausberger Eisenbahn GmbH",
+     "TRAM",
+     954
+    ],
+    [
+     "Ostdeutsche Eisenbahn GmbH",
+     "BUS",
+     427
+    ],
+    [
+     "DB Regio Bus Ost GmbH1",
+     "BUS",
+     311
+    ],
+    [
+     "NEB Niederbarnimer Eisenbahn",
+     "BUS",
+     264
+    ],
+    [
+     "Nahreisezug",
+     "BUS",
+     229
+    ],
+    [
+     "Günter Anger Güterverkehrs GmbH & Co. Omnibusvermietung KG",
+     "BUS",
+     150
+    ],
+    [
+     "DB Regio AG Nordost",
+     "BUS",
+     32
+    ],
+    [
+     "DB Fernverkehr AG",
+     "BUS",
+     14
+    ]
+   ]
+  },
+  "muenchen": {
+   "stops": 3378,
+   "patterns": 1999,
+   "perDay": [
+    620613,
+    621211,
+    620077,
+    623453,
+    469511,
+    359792,
+    614512,
+    615361,
+    615553,
+    615608,
+    618251,
+    467654,
+    359982,
+    616094,
+    616132,
+    617856,
+    458176,
+    360894,
+    360905,
+    359961,
+    585582,
+    585508,
+    588062,
+    466401,
+    362859,
+    467530,
+    359880,
+    585501,
+    587188,
+    358859,
+    586945,
+    590202,
+    467434,
+    359810,
+    617158
+   ],
+   "dupRemoved": 2516,
+   "agencies": [
+    [
+     "Bus München",
+     "BUS",
+     1609950
+    ],
+    [
+     "MVV-Regionalbus",
+     "BUS",
+     710754
+    ],
+    [
+     "Straßenbahn München",
+     "TRAM",
+     516529
+    ],
+    [
+     "U-Bahn München",
+     "SUBWAY",
+     310420
+    ],
+    [
+     "DB Regio AG S-Bahn München",
+     "SUBURBAN",
+     111776
+    ],
+    [
+     "MVV-Ruftaxi",
+     "BUS",
+     111721
+    ],
+    [
+     "ExpressBus",
+     "BUS",
+     74321
+    ],
+    [
+     "Stadtwerke Dachau, Dachau1",
+     "BUS",
+     37377
+    ],
+    [
+     "NachtBus München",
+     "BUS",
+     19027
+    ],
+    [
+     "ExpressBus München",
+     "BUS",
+     18025
+    ],
+    [
+     "NachtTram München",
+     "TRAM",
+     10484
+    ],
+    [
+     "DB Regio AG S-Bahn München",
+     "BUS",
+     4140
+    ],
+    [
+     "SEV Tram München",
+     "BUS",
+     2090
+    ],
+    [
+     "eigenwirtschaftliche Buslinien im MVV",
+     "BUS",
+     1177
+    ],
+    [
+     "Nicht in MVV integriert",
+     "BUS",
+     661
+    ],
+    [
+     "DB RegioNetz Verkehrs GmbH Südostbayernbahn",
+     "BUS",
+     521
+    ],
+    [
+     "Omnibus2",
+     "BUS",
+     360
+    ],
+    [
+     "SEV Nacht München",
+     "BUS",
+     65
+    ],
+    [
+     "go.on Gesellschaft für Bus- und Schienenverkehr mbH",
+     "BUS",
+     20
+    ],
+    [
+     "Bayerische Regiobahn",
+     "BUS",
+     8
+    ],
+    [
+     "Bus8",
+     "BUS",
+     6
+    ],
+    [
+     "BBS Schapfl KG (VMK)",
+     "BUS",
+     5
+    ],
+    [
+     "deu.mobil GmbH",
+     "BUS",
+     2
+    ],
+    [
+     "alex - Die Länderbahn GmbH DLB",
+     "BUS",
+     1
+    ]
+   ]
+  },
+  "koeln": {
+   "stops": 2902,
+   "patterns": 1511,
+   "perDay": [
+    415238,
+    415329,
+    414985,
+    422281,
+    308261,
+    193704,
+    414963,
+    414958,
+    415002,
+    416846,
+    424002,
+    314134,
+    193771,
+    415473,
+    415226,
+    398252,
+    287090,
+    197975,
+    198444,
+    193372,
+    397954,
+    397850,
+    397818,
+    308886,
+    184338,
+    295135,
+    180120,
+    380069,
+    379828,
+    379815,
+    396625,
+    403278,
+    295208,
+    180171,
+    396770
+   ],
+   "dupRemoved": 2457,
+   "agencies": [
+    [
+     "Kölner VB",
+     "BUS",
+     448043
+    ],
+    [
+     "wupsi GmbH",
+     "BUS",
+     274750
+    ],
+    [
+     "Kölner VB",
+     "TRAM",
+     272165
+    ],
+    [
+     "REVG",
+     "BUS",
+     115968
+    ],
+    [
+     "RSVG",
+     "BUS",
+     88275
+    ],
+    [
+     "Rheinbahn Bus",
+     "BUS",
+     84303
+    ],
+    [
+     "Bahnen der Stadt Monheim",
+     "BUS",
+     73899
+    ],
+    [
+     "DB Regio AG NRW",
+     "SUBURBAN",
+     53778
+    ],
+    [
+     "Bergisch Gladbach",
+     "BUS",
+     43327
+    ],
+    [
+     "Meckenheim",
+     "BUS",
+     29686
+    ],
+    [
+     "Busverkehr Rheinland",
+     "BUS",
+     25832
+    ],
+    [
+     "Stadtwerke Bonn",
+     "BUS",
+     23306
+    ],
+    [
+     "Stadtverkehr Hürth",
+     "BUS",
+     18647
+    ],
+    [
+     "Stadtverkehr Brühl",
+     "BUS",
+     18000
+    ],
+    [
+     "Wermelskirchen",
+     "BUS",
+     17188
+    ],
+    [
+     "Stadtwerke Wesseling",
+     "BUS",
+     8033
+    ],
+    [
+     "Nahreisezug",
+     "BUS",
+     3842
+    ],
+    [
+     "Stadtwerke Solingen",
+     "BUS",
+     2771
+    ],
+    [
+     "Euskirchen",
+     "BUS",
+     2356
+    ],
+    [
+     "Stadtwerke Bonn",
+     "TRAM",
+     1370
+    ],
+    [
+     "OVAG",
+     "BUS",
+     1146
+    ],
+    [
+     "National Express",
+     "BUS",
+     490
+    ],
+    [
+     "DB SEV GmbH",
+     "BUS",
+     431
+    ],
+    [
+     "Martin Becker",
+     "BUS",
+     201
+    ],
+    [
+     "Rurtalbus GmbH",
+     "BUS",
+     45
+    ]
+   ]
+  },
+  "frankfurt": {
+   "stops": 2756,
+   "patterns": 1478,
+   "perDay": [
+    427992,
+    427917,
+    427766,
+    428726,
+    315648,
+    230252,
+    429706,
+    429813,
+    429705,
+    429786,
+    431293,
+    319735,
+    230342,
+    429413,
+    427171,
+    411528,
+    314503,
+    229344,
+    229387,
+    228739,
+    411535,
+    411517,
+    411528,
+    320695,
+    230108,
+    317212,
+    228813,
+    410984,
+    410994,
+    410843,
+    410846,
+    412634,
+    317898,
+    228290,
+    410358
+   ],
+   "dupRemoved": 551,
+   "agencies": [
+    [
+     "In-der-City-Bus",
+     "BUS",
+     287215
+    ],
+    [
+     "DB Regio Bus Mitte",
+     "BUS",
+     218961
+    ],
+    [
+     "Stadtwerke Verkehrsgesellschaft Frankfurt",
+     "TRAM",
+     180524
+    ],
+    [
+     "Stadtwerke Verkehrsgesellschaft Frankfurt",
+     "SUBWAY",
+     157820
+    ],
+    [
+     "Transdev Rhein-Main",
+     "BUS",
+     131512
+    ],
+    [
+     "DB Regio AG S-Bahn Rhein-Main",
+     "SUBURBAN",
+     91798
+    ],
+    [
+     "Offenbacher Verkehrsbetriebe GmbH",
+     "BUS",
+     61574
+    ],
+    [
+     "Magistrat der Stadt Homburg v.d.H.",
+     "BUS",
+     61496
+    ],
+    [
+     "HLB Hessenbus Hofheim",
+     "BUS",
+     51157
+    ],
+    [
+     "Hanauer Straßenbahn GmbH",
+     "BUS",
+     28226
+    ],
+    [
+     "HLB Bus GmbH",
+     "BUS",
+     22786
+    ],
+    [
+     "Kreativ Tours GmbH",
+     "BUS",
+     19852
+    ],
+    [
+     "Stadtverkehr Maintal",
+     "BUS",
+     19817
+    ],
+    [
+     "Stadtwerke Oberursel",
+     "BUS",
+     19085
+    ],
+    [
+     "Stroh Bus-Verkehrs GmbH, Offenbach",
+     "BUS",
+     17051
+    ],
+    [
+     "Georg Becker GmbH & Co. KG",
+     "BUS",
+     16537
+    ],
+    [
+     "Verkehrsbetriebe Dreieich",
+     "BUS",
+     15483
+    ],
+    [
+     "Becker-Bus GmbH+Co.KG, Langen",
+     "BUS",
+     12164
+    ],
+    [
+     "Stadt Friedrichsdorf",
+     "BUS",
+     11809
+    ],
+    [
+     "Schau in's Land Hain GmbH",
+     "BUS",
+     11029
+    ],
+    [
+     "Racktours GmbH + Co. KG",
+     "BUS",
+     10839
+    ],
+    [
+     "Stroh Busverkehr GmbH",
+     "BUS",
+     10614
+    ],
+    [
+     "HEAG mobiBus GmbH + Co. KG",
+     "BUS",
+     10499
+    ],
+    [
+     "VGO Friedberg",
+     "BUS",
+     9464
+    ],
+    [
+     "Rüsselsheimer Mobilität",
+     "BUS",
+     7681
+    ],
+    [
+     "VerkehrsService GmbH Groß-Gerau",
+     "BUS",
+     7420
+    ],
+    [
+     "Fa. Stadtwerke Bad Vilbel GmbH",
+     "BUS",
+     6315
+    ],
+    [
+     "Stadtwerke Langen GmbH",
+     "BUS",
+     6011
+    ],
+    [
+     "WEFRA-Bus GbR",
+     "BUS",
+     5992
+    ],
+    [
+     "Stadtwerke Rodgau1",
+     "BUS",
+     5246
+    ],
+    [
+     "Stadtwerke Neu-Isenburg",
+     "BUS",
+     4968
+    ],
+    [
+     "Nahreisezug",
+     "BUS",
+     4032
+    ],
+    [
+     "ARGE HRS Omnibus OHG",
+     "BUS",
+     3498
+    ],
+    [
+     "HEAG Mobilo",
+     "TRAM",
+     2641
+    ],
+    [
+     "Urberacher Omnibusbetrieb",
+     "BUS",
+     2162
+    ],
+    [
+     "Stadtbus Kronberg im Taunus1",
+     "BUS",
+     2155
+    ],
+    [
+     "CityBus Mobil, Trebur",
+     "BUS",
+     2126
+    ],
+    [
+     "Omnibusbetrieb Heuser GmbH",
+     "BUS",
+     1795
+    ],
+    [
+     "SRW GmbH",
+     "BUS",
+     549
+    ],
+    [
+     "Private nicht im VRN",
+     "BUS",
+     342
+    ],
+    [
+     "Via Rhein Main Mobility GmbH",
+     "BUS",
+     205
+    ],
+    [
+     "Stadtwerke Verkehrsgesellschaft Frankfurt",
+     "BUS",
+     180
+    ],
+    [
+     "Hessische Landesbahn GmbH",
+     "BUS",
+     69
+    ],
+    [
+     "DB Regio Mitte",
+     "BUS",
+     65
+    ],
+    [
+     "Main-Taunus-Verkehrsgesellschaft mbH",
+     "BUS",
+     30
+    ],
+    [
+     "DB Regio AG Bayern",
+     "BUS",
+     21
+    ],
+    [
+     "FS Omnibus GmbH & Co. KG",
+     "BUS",
+     14
+    ]
+   ]
+  },
+  "augsburg": {
+   "stops": 717,
+   "patterns": 630,
+   "perDay": [
+    91288,
+    91299,
+    91327,
+    93256,
+    59521,
+    42352,
+    87386,
+    87387,
+    87386,
+    87403,
+    89458,
+    56499,
+    41856,
+    87571,
+    87572,
+    87698,
+    45561,
+    43578,
+    43578,
+    42025,
+    74890,
+    74890,
+    74890,
+    54615,
+    43835,
+    55396,
+    41619,
+    25178,
+    25178,
+    9826,
+    25300,
+    25950,
+    13151,
+    9825,
+    28493
+   ],
+   "dupRemoved": 2434,
+   "agencies": [
+    [
+     "STRASSENBAHN",
+     "TRAM",
+     176748
+    ],
+    [
+     "OMNIBUS",
+     "BUS",
+     176001
+    ],
+    [
+     "RBA Augsburg",
+     "BUS",
+     16225
+    ],
+    [
+     "Lech Nord",
+     "BUS",
+     14337
+    ],
+    [
+     "Demmelmair",
+     "BUS",
+     11254
+    ],
+    [
+     "Egenberger",
+     "BUS",
+     8469
+    ],
+    [
+     "Schwabenbus",
+     "BUS",
+     6062
+    ],
+    [
+     "Koenigsbrunn Stadtbus",
+     "BUS",
+     5986
+    ],
+    [
+     "Lech Süd (ab 2025)",
+     "BUS",
+     5296
+    ],
+    [
+     "Anrufsammeltaxi1",
+     "BUS",
+     5259
+    ],
+    [
+     "Holzwinkel (ab 2026)",
+     "BUS",
+     2126
+    ],
+    [
+     "Wittelsbacher Land 01",
+     "BUS",
+     2059
+    ],
+    [
+     "Friedberg 011",
+     "BUS",
+     1925
+    ],
+    [
+     "Bus9",
+     "BUS",
+     1769
+    ],
+    [
+     "Bus RV Oberbayern",
+     "BUS",
+     1568
+    ],
+    [
+     "Zusam1",
+     "BUS",
+     1328
+    ],
+    [
+     "Wittelsbacher Land 03 (ab j21)",
+     "BUS",
+     1316
+    ],
+    [
+     "Wertach 02",
+     "BUS",
+     1083
+    ],
+    [
+     "Schwabenbus 7 (Bündel Nr. 18)",
+     "BUS",
+     996
+    ],
+    [
+     "STRASSENBAHN",
+     "BUS",
+     708
+    ],
+    [
+     "Wittelsbacher Land 02 (ab j21)",
+     "BUS",
+     520
+    ],
+    [
+     "BBS Brandner (VMK)",
+     "BUS",
+     516
+    ],
+    [
+     "Bayerische Regiobahn",
+     "BUS",
+     480
+    ],
+    [
+     "SONDERVERKEHRE",
+     "BUS",
+     255
+    ],
+    [
+     "ExpressBus",
+     "BUS",
+     156
+    ],
+    [
+     "Paartal 01",
+     "BUS",
+     132
+    ],
+    [
+     "Westliche Wälder 01 (ab j27)",
+     "BUS",
+     121
+    ],
+    [
+     "eigenwirtschaftliche Buslinien im MVV",
+     "BUS",
+     100
+    ],
+    [
+     "Stauden 02 (ab j24)",
+     "BUS",
+     84
+    ],
+    [
+     "Arverio Bayern GmbH",
+     "BUS",
+     24
+    ],
+    [
+     "Ludwig",
+     "BUS",
+     18
+    ],
+    [
+     "DB Regio AG Bayern",
+     "BUS",
+     3
+    ]
+   ]
+  }
+ }
+}
